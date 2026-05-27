@@ -1,0 +1,6 @@
+{
+  "name": "Sahara Sleep",
+  "description": "A warm and minimalist alarm and daily routine app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
